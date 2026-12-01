@@ -13,15 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Hyprland/Hyprland.md",
+                "file": "Ingles Hoy.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Hyprland"
+              "title": "Ingles Hoy"
+            }
+          },
+          {
+            "id": "bb4a6b51ee5971c5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Research Chickens.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Research Chickens"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -176,10 +191,29 @@
       "bases:Create new base": false
     }
   },
-  "active": "65fcc75968500eca",
+  "active": "bb4a6b51ee5971c5",
   "lastOpenFiles": [
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Wayland/Wayland.md",
+    "Ingles Hoy.md",
+    "Research Chickens.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/pacman.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/Documentación/Arch User Repository.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Paquetes/core.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Paquetes/cachyos.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Paquetes/multilib.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Paquetes/extra.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/pacscripts.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Paquetes",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/pacsearch.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/paclist.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/rankmirrors.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/pactree.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/pacdiff.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/paccache.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/CLI.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Documentación/Conflictos de dependencias.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Hyprland/Hyprland.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Hyprland/Untitled.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Wayland/Wayland.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Wayland",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Entorno Gráfico.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Entorno/Hyprland",
@@ -194,26 +228,7 @@
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Tecnologías de Interfaz de Usuario/Canvas-Based/Qt/QML",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Tecnologías de Interfaz de Usuario/Canvas-Based/Qt/Referencia/Untitled",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Tecnologías de Interfaz de Usuario/Canvas-Based/Qt/Referencia",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Tecnologías de Interfaz de Usuario/Canvas-Based/Qt/Documentación",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Estructura de Archivos.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Desarrollo de Aplicaciones.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Windows/Windows.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Sin título.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Windows/Windows 1.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Tecnologías de Interfaz de Usuario/Tecnologías de Interfaz de Usuario.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/Documentación/Arch User Repository.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/pacman.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Documentación/Untitled.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/pacman/Referencia/CLI.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Linux.md",
-    "Documentos/Inteligencia Artificial/Google/Antigravity/Antigravity IDE/Documentación/Configuración.md",
-    "Documentos/Inteligencia Artificial/Google/Antigravity/Antigravity.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Lua/Lua.md",
-    "UniversalOS/UniversalOS.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Arch Linux/Documentación/Repositorios Oficiales.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/cat.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/basename.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Fundamentos/Fundamentos.md",
     "Archivos Adjuntos/Isaac Callbacks.png",
     "Archivos Adjuntos/Isaac Callbacks.svg",
     "Archivos Adjuntos/Isaac Execution Order.png",
