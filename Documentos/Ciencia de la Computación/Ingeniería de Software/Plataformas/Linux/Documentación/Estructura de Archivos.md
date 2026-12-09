@@ -40,3 +40,5 @@ El directorio `/proc` contiene la información sobre los procesos que se están 
 ## Punto de montaje para medios extraíbles `/media`
 ## Montar directorio `/mnt`
 ## Datos de servicio `/srv`
+## Unix System Resources `/usr`
+Guarda la mayoría de los programas instalados, librerías y recursos compartidos del sistema que no son indispensables para el arranque inicial.
