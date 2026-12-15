@@ -1,0 +1,2 @@
+# Interfaz de Línea de Comandos makepkg
+makepkg es una herramienta de línea de comandos que automatiza la construcción de paquetes instalables en Arch Linux a partir de un archivo de instrucciones llamada `PKGBUILD`.

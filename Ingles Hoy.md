@@ -32,3 +32,49 @@ Synonym of gradually, or calmly and in a controlled way.
 The beliefs people have, especially what is right and wrong and what is most important in life, that control their behaviour.
 ### Vision
 An idea or mental image of something, an experience in which you see things that do not exist physically, when your mind is affected powerfully by something such as deep religious thought or drugs or mental illness, the ability to imagine how a society coud develop in the future and to plan for this or the ability to see
+
+## First exercise
+Rewrite the sentences so the conditional clause comes first. Then select what kind of sentence is each one (advice, instruction, general truth, warning...)
+1. You will get better results if you practice regularly
+   If you practice regularly, you will get better results. (Advice)
+2. People become more confident if they step outside their comfort zone
+   If people step outside their comfort zone, they become more confident (General Truth) 
+3. We won't finish the project on time if everyone keeps arriving late
+   If everyone keeps arriving late, we won't finish the project on time (Warning)
+4. Technology becomes dangerous when people use it irresponsibly
+   If people use technology irresponsibly, it becomes dangerous (**General truth**)
+5. I'll lend you my laptop if you promise to take care of it
+   If you promise to take care of my laptop, I'll lend **it to you** (**Deal**)
+6. You should contact the manager if you experience any problems
+   If you experience any problems, you should contact the manager (Instruction)
+7. Robots will replace certain jobs if companies continue investing in automation
+   If companies continue investing in automation, robots will replace certain jobs (prediction)
+8. Plants die if they don't receive enough sunlight and water
+   If plants don't receive enough sunlight and water, they die (General truth)
+9. I'll consider your proposal if you give me more details
+   If you give me more details, I'll consider your proposal (**Promise**)
+10. People make better decisions if they have access to reliable information
+    If people have access to reliable information, they make better decisions (General Truth) 
+
+## Second exercise
+Change the sentences to indirect speech
+1. "I haven't finished reading this book yet", Sophie said
+   Sophie said that she had not finished this book yet
+2. "Why are you looking me like that?" James asked his friend
+   James asked to his friend why was he looking him like that
+3. "We will probably move to Canada next year", they explained
+   They explained that they would probably move to Canada next year
+4. "Don't forget to send me the documents tonight", the manager told his assistant
+   The manager told his assistant to not forget to send him the document tonight
+5. "Have you ever lid to your best friend?" Maria asked me
+   Maria asked me if I had ever lied to my best friend
+6. "I was studying when the electricity went out", Daniel explained
+   Daniel explained that he was been studying when the electricity went out
+7. "You should be more careful with your money" my father told me
+   My father told me that I should be more careful with your money
+8. "Can you tell me where the nearest pharmacy is?" the tourist asked
+   The tourist asked if I could tell him where the nearest pharmacy is.
+9. "I had already eaten before they arrived", Laura said
+   Laura said that she had already eaten before they arrived
+10. "Please don't tell anyone what I told you yesterday" Kevin begged his brother
+    Kevin begged his brother that please I don't tell anyone what he told me yesterday
