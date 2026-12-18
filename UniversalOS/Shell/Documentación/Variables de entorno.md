@@ -1,0 +1,4 @@
+# Variables de Entorno
+## `$UNIVERSALOS_SHELL`
+## `$UNIVERSALOS_HYPR`
+## `UNIVERSALOS_BIN`

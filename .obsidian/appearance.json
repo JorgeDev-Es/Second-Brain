@@ -1,8 +1,9 @@
 {
-  "textFontFamily": "Geist,Segoe UI Variable Display,Outfit",
-  "interfaceFontFamily": "Geist",
+  "textFontFamily": "Geist,Segoe UI Variable Display,Outfit,SF Pro Display",
+  "interfaceFontFamily": "SF Pro Display,SF Pro",
   "cssTheme": "Catppuccin",
   "enabledCssSnippets": [],
   "theme": "system",
-  "showRibbon": true
+  "showRibbon": true,
+  "monospaceFontFamily": "SF Mono"
 }
