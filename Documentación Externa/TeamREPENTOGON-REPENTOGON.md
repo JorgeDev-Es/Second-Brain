@@ -12116,7 +12116,7 @@ Our ultimate goal is to reduce the amount of asinine workarounds needed in order
 
 REPENTOGON is free and open source, and always will be. We're far from finished- expect even more new features in the future.
 
-Head over to the [installation guide](../../install.md) to get started. PLEASE let us know of any bugs or crashes that arise- we've done lots of testing but can't possibly predict every single mod configuration.
+Head over to the [installation guide](Documentos/Ciencia%20de%20la%20Computación/Ingeniería%20de%20Software/Herramientas%20de%20Desarrollo/Administradores%20de%20Paquetes/pip/CLI/Comandos/install.md) to get started. PLEASE let us know of any bugs or crashes that arise- we've done lots of testing but can't possibly predict every single mod configuration.
 
 ================================================================================
 // File: docs/docs/changes/Debugging.md
@@ -20266,7 +20266,7 @@ Additionally, you can visit the **#repentogon** channel in [The Modding of Isaac
 
 ???+ info
     如需视频教程，请参考[Catinsurance's的安装指南（YouTube，英文）](https://youtu.be/hF4ngfDn364)  
-    如果页面内容过期，请以[英文页面](install.md)为准。
+    如果页面内容过期，请以[英文页面](Documentos/Ciencia%20de%20la%20Computación/Ingeniería%20de%20Software/Herramientas%20de%20Desarrollo/Administradores%20de%20Paquetes/pip/CLI/Comandos/install.md)为准。
 
 为了安装运行REPENTOGON，你需要：
 
