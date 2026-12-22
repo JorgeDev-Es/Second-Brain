@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/install.md",
+                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Split Package.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "install"
+              "title": "Split Package"
             }
           }
         ]
@@ -166,7 +166,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "mermaid-tools:Open Mermaid Toolbar": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -176,9 +175,22 @@
       "bases:Create new base": false
     }
   },
-  "active": "36f4e08fc1a340b4",
+  "active": "16fff11c433395a9",
   "lastOpenFiles": [
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Sesión.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Split Package.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Linux.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Directorio de Trabajo.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Variables de Entorno.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/makepkg.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Bases de Datos.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/install.md",
+    "Reorganizar/AI Learning/Documentos/Computer Science/Software Engineering/Software Development/Development Tools/Package Manager/PNPM/Reference/CLI/Commands/install.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Documentación/Ramas.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/CLI/git CLI.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Git.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/Untitled.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/greetd.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd",
@@ -187,7 +199,6 @@
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/Arch Linux.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/Paquetes",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Referencia/CLI/pacman.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Referencia/CLI",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Documentación/rustc.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Referencia/CLI/rustc.md",
@@ -197,22 +208,10 @@
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Hardware",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI/loginctl.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI/systemctl.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI/journalctl.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/systemd.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación/systemd-logind.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación/systemd-networkd.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación/systemd-boot.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación/systemd-journald.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Linux.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/systemd-journald",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Git.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/Cargo/Referencia/CLI/fetch.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/Cargo/Referencia/CLI/new.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Cargo.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Rust/Referencia/CLI",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Servidores Gráficos/Hyprland/Documentación"
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Rust/Referencia/CLI"
   ]
 }
