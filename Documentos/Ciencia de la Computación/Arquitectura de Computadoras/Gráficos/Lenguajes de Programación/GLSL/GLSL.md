@@ -1,5 +1,5 @@
 # OpenGL Shading Language
-GLSL es un lenguaje de programación de alto nivel con una sintaxis basada en el lenguaje de programación C.
+GLSL es un lenguaje de programación de alto nivel con una sintaxis basada en el lenguaje de programación C diseñado para escribir shaders dentro del ecosistema de OpenGL, OpenGL ES, WebGL y flujos compatibles con Vulkan.
 ## Lenguaje de programación
 GLSL es un lenguaje de programación por lo que tiene sus propias reglas y sintaxis propias.
 

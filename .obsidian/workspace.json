@@ -13,15 +13,46 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Split Package.md",
+                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/PID.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Split Package"
+              "title": "PID"
+            }
+          },
+          {
+            "id": "38f62ba904b3ef05",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Documentación/Ramas.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Ramas"
+            }
+          },
+          {
+            "id": "2fa1bcfcd888ecbe",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -83,7 +114,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 471.3828125
+    "width": 323.9494819641113
   },
   "right": {
     "id": "9a19bb13e45e69a9",
@@ -147,13 +178,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Ingles Hoy.md",
+                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/Documentación/Configuración.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Esquema de Programación"
+              "title": "Outline"
             }
           }
         ],
@@ -166,6 +197,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "mermaid-tools:Open Mermaid Toolbar": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -175,43 +207,43 @@
       "bases:Create new base": false
     }
   },
-  "active": "16fff11c433395a9",
+  "active": "36f4e08fc1a340b4",
   "lastOpenFiles": [
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Sesión.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Split Package.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Linux.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Directorio de Trabajo.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación/Variables de Entorno.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/makepkg.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Bases de Datos.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/Documentación",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/install.md",
-    "Reorganizar/AI Learning/Documentos/Computer Science/Software Engineering/Software Development/Development Tools/Package Manager/PNPM/Reference/CLI/Commands/install.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Documentación/Ramas.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/CLI/git CLI.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Git.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/CLI/Untitled.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Python/Bibliotecas/requests/requests.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/uv/uv.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Fish.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/greetd.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/sddm.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/Paquetes/xf86-input-libinput.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/Arch Linux.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/Paquetes",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Referencia/CLI/pacman.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Referencia/CLI",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Documentación/rustc.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Referencia/CLI/rustc.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/cargo/Referencia/CLI/cargo.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Hardware/Advanced Error Reporting.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Hardware/PCI.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Hardware",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI/loginctl.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI/systemctl.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia/CLI",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Referencia",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/Documentación",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Sistemas de Inicio/systemd/systemd-journald",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Rust/Referencia/CLI"
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/Documentación/Configuración.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/Documentación/Inicialización del Servicio.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Configuraciones.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/sddm",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Display Managers/greetd/Documentación",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/SIMT.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/SIMD.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Documentación/Shaders.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Frameworks/OpenGL/OpenGL.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Documentación",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Frameworks/Vulkan/Vulkan.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación/HLSL/HLSL.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Frameworks/OpenGL",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Frameworks/Vulkan",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Frameworks",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación/Slang/Slang.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación/GLSL/GLSL.md",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación/Slang",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación/HLSL",
+    "Documentos/Ciencia de la Computación/Arquitectura de Computadoras/Gráficos/Lenguajes de Programación",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Lua/Lua.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Python/Python.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Instalación de paquetes.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Dual Boot.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/PID.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Comandos/fish_add_path.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Configuración.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Configuración^Los.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Servidores Gráficos/Hyprland/CLI/hyprland.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Comandos",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Untitled.md"
   ]
 }

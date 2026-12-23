@@ -8,3 +8,5 @@ El sitio web oficial de uv es https://docs.astral.sh/uv/.
 El repositorio oficial es https://github.com/astral-sh/uv.
 ## Instalación
 El sitio web oficial de instalación es https://docs.astral.sh/uv/#installation
+## Referencias
+https://docs.astral.sh/uv/
