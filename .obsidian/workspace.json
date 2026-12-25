@@ -30,7 +30,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Documentación/Ramas.md",
+                "file": "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Scripts PKGBUILD.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -38,7 +38,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Ramas"
+              "title": "Scripts PKGBUILD"
             }
           },
           {
@@ -207,8 +207,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "36f4e08fc1a340b4",
+  "active": "38f62ba904b3ef05",
   "lastOpenFiles": [
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Scripts PKGBUILD.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/makepkg/makepkg.md",
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administrador de Sistema de Versiones/Git/Documentación/Ramas.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Python/Bibliotecas/requests/requests.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Herramientas de Desarrollo/Administradores de Paquetes/uv/uv.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Fish.md",
@@ -236,14 +240,10 @@
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Lua/Lua.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Lenguajes de Programación/Python/Python.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/Documentación/Instalación de paquetes.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Distribuciones/Arch Linux/CLI/pacman/pacman.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/Dual Boot.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Documentación/PID.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Comandos/fish_add_path.md",
     "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Configuración.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Configuración^Los.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Servidores Gráficos/Hyprland/CLI/hyprland.md",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Comandos",
-    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Documentación/Untitled.md"
+    "Documentos/Ciencia de la Computación/Ingeniería de Software/Plataformas/Linux/Interprete de Comandos/Fish/Comandos"
   ]
 }
